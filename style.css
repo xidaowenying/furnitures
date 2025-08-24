@@ -1,0 +1,113 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* header */
+header {
+    display: flex;
+    /* justify-content: space-between; */
+    padding: 6px 320px;
+    
+}
+
+
+.search button{
+    margin-top: 10px;
+}
+
+
+header input {
+    border: none;
+    border-bottom: 1px solid #939292; /* 下線だけ残す */
+    outline: none; /* フォーカス時の青枠を消す */
+    /* padding: 5px; */
+    margin-left: 130px;
+    font-size: 16px;
+    width: 300px;
+}
+.login{
+    margin-left: 120px;
+    display: flex;              /* フレックスボックスを使用 */
+    flex-direction: column;     /* 縦方向に並べる */
+    align-items: center;        /* 横方向中央揃え */
+    justify-content: center;    /* 縦方向中央揃え */
+    text-align: center;         /* 文字中央 */
+}
+
+
+
+.cart{
+    margin-left: 10px;
+    display: flex;              /* フレックスボックスを使用 */
+    flex-direction: column;     /* 縦方向に並べる */
+    align-items: center;        /* 横方向中央揃え */
+    justify-content: center;    /* 縦方向中央揃え */
+    text-align: center;         /* 文字中央 */
+}
+
+
+header p {
+    font-size: 12px;
+}
+
+
+.mainpic {
+    margin-bottom: 80px;
+}
+
+main {
+    text-align: center;
+
+}
+
+h2 {
+    padding-right: 680px;
+    margin-bottom: 30px;
+    font-weight: 400;
+}
+
+.furnitures {
+    margin: 0 auto;
+    width: 57%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    /* border: 1px solid blue; */
+
+}
+.furnitures p{
+    text-align: left;
+}
+
+.furnitures img {
+    width: 262px;
+    /* width: calc((100% - 9px) / 3); なぜ効かない？*/
+    height: auto;
+}
+
+/* ボタンが押せない！？ */
+.button {
+
+    width: 600px;
+    height: 50px;
+    background-color: white;
+    font-size: 16px;
+    margin-bottom: 50px;
+    margin-top: 30px;
+}
+
+.button:hover {
+    color: grey;
+}
+
+footer {
+    height: 60px;
+    background-color: rgb(71, 71, 71);
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 18px 320px;
+}
+
